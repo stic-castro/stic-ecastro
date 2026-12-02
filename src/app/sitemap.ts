@@ -1,0 +1,2 @@
+import type {MetadataRoute} from 'next';
+export default function sitemap():MetadataRoute.Sitemap{const base=process.env.NEXT_PUBLIC_SITE_URL||'http://localhost:3000';const paths=['','nosotros','servicios','productos','proyectos','coaprendizaje','contacto'];return ['es','en'].flatMap(locale=>paths.map(path=>({url:`${base}/${locale}${path?`/${path}`:''}`,lastModified:new Date(),alternates:{languages:{es:`${base}/es${path?`/${path}`:''}`,en:`${base}/en${path?`/${path}`:''}`}}})));}

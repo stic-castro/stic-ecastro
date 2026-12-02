@@ -1,0 +1,247 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Nosotros",
+    "services": "Servicios",
+    "products": "Productos",
+    "projects": "Proyectos",
+    "learning": "Coaprendizaje",
+    "contact": "Contacto",
+    "quote": "Solicitar cotización"
+  },
+  "hero": {
+    "eyebrow": "Ingeniería · Fabricación · Tecnología",
+    "title": "Transformamos ideas en soluciones industriales.",
+    "body": "Diseñamos, fabricamos y desarrollamos soluciones industriales mediante ingeniería, mecanizado y automatización, impulsando la productividad de las empresas.",
+    "primary": "Solicitar cotización",
+    "secondary": "Conocer nuestros servicios",
+    "since": "Ingeniería y fabricación desde 2010"
+  },
+  "intro": {
+    "eyebrow": "Quiénes somos",
+    "title": "Ingeniería, experiencia e innovación para la industria.",
+    "body": "Desde nuestras raíces en la tornería y el mecanizado, evolucionamos hacia el desarrollo de soluciones industriales integrales. Combinamos experiencia práctica, ingeniería y tecnología para responder a necesidades productivas reales.",
+    "stat1": "Desde",
+    "stat2": "Soluciones a medida",
+    "stat3": "Enfoque"
+  },
+  "services": {
+    "eyebrow": "Lo que hacemos",
+    "title": "Capacidades para impulsar tu producción.",
+    "body": "Integramos conocimientos mecánicos, eléctricos y tecnológicos para resolver desafíos industriales.",
+    "more": "Ver servicio",
+    "all": "Explorar servicios",
+    "items": [
+      {
+        "title": "Automatización industrial",
+        "body": "Diseño e integración de soluciones de control, automatización y optimización de procesos.",
+        "image": "/images/services/control-panel-automation.webp"
+      },
+      {
+        "title": "Fabricación de maquinaria",
+        "body": "Diseño y fabricación de equipos, estructuras y componentes adaptados a cada necesidad.",
+        "image": "/images/services/conveyor-automation-line.jpg"
+      },
+      {
+        "title": "Mantenimiento industrial",
+        "body": "Diagnóstico, reparación, mantenimiento preventivo y correctivo de maquinaria.",
+        "image": "/images/workshop/industrial-oven-maintenance.webp"
+      },
+      {
+        "title": "Tornería y mecanizado",
+        "body": "Fabricación y recuperación de piezas especiales según planos, muestras o especificaciones.",
+        "image": "/images/workshop/technician-machine-maintenance.webp"
+      },
+      {
+        "title": "Soluciones metalmecánicas",
+        "body": "Desarrollo de componentes, adaptaciones y soluciones mecánicas personalizadas.",
+        "image": "/images/services/conveyor-curved-line.webp"
+      }
+    ],
+    "detailSets": [
+      [
+        "Diseño e implementación de automatización",
+        "Modernización de maquinaria, integración de sistemas de control, soluciones electromecánicas y optimización de procesos."
+      ],
+      [
+        "Equipos y estructuras a medida",
+        "Diseño, fabricación, montaje e instalación de equipos y componentes según requerimientos específicos."
+      ],
+      [
+        "Mantenimiento y diagnóstico",
+        "Mantenimiento preventivo y correctivo, reparación, recuperación de componentes y diagnóstico de fallas."
+      ],
+      [
+        "Piezas especiales y precisión",
+        "Tornería, fresado, fabricación de ejes, bujes y piezas según planos, muestras o especificaciones."
+      ],
+      [
+        "Fabricación y adaptación mecánica",
+        "Fabricación de componentes metálicos y desarrollo de soluciones mecánicas personalizadas."
+      ]
+    ]
+  },
+  "products": {
+    "eyebrow": "Línea automotriz",
+    "title": "Separadores y adaptadores de aros.",
+    "body": "Fabricamos soluciones para adaptar configuraciones de ruedas, con opciones en acero y aluminio según medidas y patrón de pernos requeridos.",
+    "cta": "Consultar mi vehículo",
+    "note": "Cada aplicación debe verificarse con las medidas y especificaciones del vehículo.",
+    "material": "Fabricación en acero y aluminio",
+    "custom": "Medidas y patrones personalizados",
+    "shipping": "Envíos a todo Bolivia"
+  },
+  "trust": {
+    "eyebrow": "Experiencia y confianza",
+    "title": "Empresas que han confiado en nuestro trabajo.",
+    "body": "Hemos ofrecido servicios y desarrollado relaciones comerciales con empresas de distintos sectores productivos.",
+    "clients": [
+      "Copelme",
+      "Coronilla",
+      "Protex",
+      "Tortitacos",
+      "Topdrinks"
+    ]
+  },
+  "learning": {
+    "eyebrow": "Impacto social",
+    "title": "Formamos talento. Construimos oportunidades.",
+    "body": "Nuestro programa gratuito de Coaprendizaje Técnico acerca a jóvenes a herramientas, maquinaria y experiencias prácticas para desarrollar habilidades y abrir nuevas oportunidades laborales y productivas.",
+    "cta": "Conoce el programa",
+    "join": "Quiero participar",
+    "topics": [
+      "Herramientas y equipos",
+      "Soldadura SMAW y MIG/MAG",
+      "Tornería y fresado",
+      "Mecanizado",
+      "Electromecánica",
+      "Introducción a la automatización"
+    ],
+    "note": "Programa de formación práctica. La participación y las actividades se coordinan directamente con STIC.",
+    "paidCourses": "STIC también contempla cursos técnicos intensivos de pago como una alternativa complementaria de formación especializada."
+  },
+  "award": {
+    "eyebrow": "Reconocimiento",
+    "title": "Ganadores SuperStar Bolivia 2026",
+    "body": "Categoría Triple Impacto. Un reconocimiento al trabajo que conecta innovación industrial, desarrollo productivo y oportunidades de formación técnica."
+  },
+  "process": {
+    "eyebrow": "Cómo trabajamos",
+    "title": "De la necesidad a la solución.",
+    "steps": [
+      "Identificamos tu necesidad",
+      "Analizamos y proponemos",
+      "Diseñamos y planificamos",
+      "Fabricamos o implementamos",
+      "Entregamos y damos seguimiento"
+    ]
+  },
+  "contact": {
+    "eyebrow": "Hablemos de tu proyecto",
+    "title": "Cuéntanos qué necesitas resolver.",
+    "body": "Nuestro equipo puede ayudarte a evaluar tu requerimiento y encontrar una solución técnica.",
+    "name": "Nombre completo",
+    "company": "Empresa (opcional)",
+    "email": "Correo electrónico",
+    "phone": "WhatsApp / Teléfono",
+    "service": "Tipo de servicio",
+    "select": "Selecciona una opción",
+    "message": "Describe tu requerimiento",
+    "send": "Enviar solicitud",
+    "sending": "Enviando…",
+    "success": "¡Solicitud recibida! Nos pondremos en contacto contigo.",
+    "error": "No se pudo enviar. Inténtalo nuevamente o escríbenos por WhatsApp.",
+    "required": "Este campo es obligatorio",
+    "services": [
+      "Automatización industrial",
+      "Fabricación de maquinaria",
+      "Mantenimiento industrial",
+      "Tornería y mecanizado",
+      "Separadores y adaptadores",
+      "Coaprendizaje técnico",
+      "Otro"
+    ],
+    "attachment": "Adjuntar imagen o PDF (opcional)"
+  },
+  "footer": {
+    "tagline": "Soluciones industriales mediante ingeniería, fabricación y tecnología.",
+    "location": "Sacaba, Cochabamba, Bolivia",
+    "links": "Explora",
+    "contact": "Contacto",
+    "social": "Síguenos",
+    "rights": "Todos los derechos reservados."
+  },
+  "pages": {
+    "aboutTitle": "Una empresa que evoluciona con la industria",
+    "aboutBody": "STIC nació en 2010 como un taller familiar de tornería y mecanizado. Hoy orienta su experiencia al desarrollo de soluciones industriales integrales, combinando fabricación mecánica, mantenimiento, automatización y tecnología.",
+    "servicesTitle": "Servicios industriales",
+    "productsTitle": "Productos automotrices",
+    "projectsTitle": "Proyectos y capacidades",
+    "learningTitle": "Coaprendizaje Técnico",
+    "contactTitle": "Contacto y cotizaciones",
+    "contactBody": "Estamos en Sacaba, Cochabamba, Bolivia. Escríbenos para conversar sobre tu proyecto.",
+    "aboutEyebrow": "Ingeniería y tecnología",
+    "aboutHeadline": "De un taller familiar a soluciones industriales integrales.",
+    "aboutParagraph2": "La evolución de STIC se apoya en la experiencia acumulada en tornería y mecanizado y en la incorporación progresiva de diseño, fabricación de maquinaria, mantenimiento y automatización. El objetivo es comprender cada necesidad y desarrollar una respuesta técnica adecuada.",
+    "aboutParagraph3": "Trabajamos desde Sacaba, Cochabamba, con una visión de crecimiento vinculada al desarrollo productivo de Bolivia.",
+    "aboutFocus": "Nuestro enfoque",
+    "aboutFocusTitle": "Ingeniería aplicada a necesidades reales.",
+    "aboutCards": [
+      {
+        "title": "Capacidad técnica",
+        "body": "Experiencia práctica en fabricación, mantenimiento y mecanizado."
+      },
+      {
+        "title": "Soluciones a medida",
+        "body": "Adaptamos el diseño y la ejecución al requerimiento de cada cliente."
+      },
+      {
+        "title": "Innovación productiva",
+        "body": "Integramos tecnología y automatización para mejorar procesos."
+      }
+    ],
+    "projectsIntro": "Una selección de fotografías de maquinaria, fabricación e intervenciones técnicas compartidas por STIC. Las imágenes muestran capacidades y trabajos, sin atribuirles datos de cliente o especificaciones no confirmadas.",
+    "productsCatalog": "Catálogo STIC",
+    "productsPublished": "Productos publicados",
+    "productsPrequote": "La medida correcta empieza con información precisa.",
+    "productsPrequoteBody": "Para verificar una aplicación, comparte marca, modelo, año del vehículo, patrón de pernos, centro de rueda y medidas requeridas. STIC confirmará la factibilidad antes de fabricar.",
+    "sendQuery": "Enviar consulta",
+    "learningHeadline": "Conocimiento técnico que abre oportunidades.",
+    "learningParagraph": "El Coaprendizaje Técnico busca acercar a jóvenes a herramientas, equipos y experiencias prácticas en un entorno de colaboración. Promueve la inclusión, la participación de mujeres en actividades técnicas y el desarrollo de capacidades para el trabajo y el emprendimiento productivo.",
+    "learningPrinciples": "Principios",
+    "learningPrinciplesTitle": "Formación práctica, colaboración e inclusión.",
+    "learningCards": [
+      {
+        "title": "Práctica",
+        "body": "Aprender con herramientas, maquinaria y situaciones reales."
+      },
+      {
+        "title": "Colaboración",
+        "body": "Compartir conocimientos y desarrollar habilidades en equipo."
+      },
+      {
+        "title": "Oportunidades",
+        "body": "Acercar a jóvenes a experiencias técnicas y productivas."
+      }
+    ],
+    "servicesEyebrow": "Capacidades",
+    "serviceLabel": "Servicio",
+    "automotiveEyebrow": "Automotriz",
+    "customManufacturing": "Fabricación personalizada",
+    "projectsEyebrow": "Galería",
+    "socialImpactEyebrow": "Impacto social",
+    "handsOnLearning": "Aprender haciendo",
+    "practicalLearning": "Aprendizaje práctico",
+    "contactEyebrow": "Contacto",
+    "letsTalk": "Hablemos",
+    "projectPhotoLabels": [
+      "Línea transportadora industrial",
+      "Sistema transportador curvo",
+      "Línea de producción",
+      "Mantenimiento de equipo industrial",
+      "Intervención de tablero de control",
+      "Mantenimiento electromecánico",
+      "Mantenimiento de sistema de gas"
+    ]
+  }
+}

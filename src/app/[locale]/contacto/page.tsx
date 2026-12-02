@@ -1,0 +1,5 @@
+import {getTranslations} from 'next-intl/server';
+import {ContactForm} from '@/components/public/contact-form';
+import {MapPin,MessageCircle} from 'lucide-react';
+export async function generateMetadata(){const t=await getTranslations('pages');return {title:t('contactTitle')}}
+export default async function ContactPage(){const t=await getTranslations();return <><section className="page-hero"><div className="container"><span className="eyebrow">STIC / {t('pages.contactEyebrow')}</span><h1>{t('pages.contactTitle')}</h1><p>{t('pages.contactBody')}</p></div></section><section className="section contact-band"><div className="container contact-grid"><div className="contact-info"><span className="eyebrow">{t('pages.letsTalk')}</span><h2>{t('contact.title')}</h2><p>{t('contact.body')}</p><div className="contact-method"><MessageCircle size={20}/><a href="https://wa.me/59162642431" target="_blank" rel="noreferrer">WhatsApp: 62642431</a></div><div className="contact-method"><MapPin size={20}/><span>Sacaba, Cochabamba, Bolivia</span></div><p style={{fontSize:'.82rem'}}>{t('footer.social')}</p></div><ContactForm/></div></section></>}

@@ -1,0 +1,8 @@
+import Image from 'next/image';
+import {getTranslations,getLocale} from 'next-intl/server';
+import {Link} from '@/i18n/navigation';
+import {ArrowUpRight} from 'lucide-react';
+import {getPublishedServices} from '@/lib/content';
+type Service={title:string;body:string;image:string};
+export async function generateMetadata(){const t=await getTranslations('pages');return {title:t('servicesTitle')}}
+export default async function ServicesPage(){const t=await getTranslations();const locale=await getLocale();const dynamic=await getPublishedServices(locale);const fallback=t.raw('services.items') as Service[];const items:Service[]=dynamic.length?dynamic.map((item,i)=>({title:item.translations[0]?.title||'Servicio STIC',body:item.translations[0]?.description||'',image:item.cover_image||fallback[i%fallback.length].image})):fallback;const details=t.raw('services.detailSets') as string[][];return <><section className="page-hero"><div className="container"><span className="eyebrow">STIC / {t('pages.servicesEyebrow')}</span><h1>{t('pages.servicesTitle')}</h1><p>{t('services.body')}</p></div></section><section className="section"><div className="container"><div className="cards-grid">{items.map((s,i)=><article className="service-card" key={s.title}><Image src={s.image} alt={s.title} width={900} height={600}/><div className="service-content"><span className="eyebrow">0{i+1} / {t('pages.serviceLabel')}</span><h3>{s.title}</h3><p>{s.body}</p><ul style={{paddingLeft:18,color:'var(--muted)',fontSize:'.83rem',lineHeight:1.8}}>{(details[i]||[]).map(d=><li key={d}>{d}</li>)}</ul><Link className="text-link" href="/contacto">{t('contact.send')} <ArrowUpRight size={15}/></Link></div></article>)}</div></div></section></>}

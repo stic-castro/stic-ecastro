@@ -1,0 +1,247 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "products": "Products",
+    "projects": "Projects",
+    "learning": "Technical learning",
+    "contact": "Contact",
+    "quote": "Request a quote"
+  },
+  "hero": {
+    "eyebrow": "Engineering · Manufacturing · Technology",
+    "title": "We turn ideas into industrial solutions.",
+    "body": "We design, manufacture and develop industrial solutions through engineering, machining and automation, helping companies improve productivity.",
+    "primary": "Request a quote",
+    "secondary": "Explore our services",
+    "since": "Engineering and manufacturing since 2010"
+  },
+  "intro": {
+    "eyebrow": "Who we are",
+    "title": "Engineering, experience and innovation for industry.",
+    "body": "From our roots in turning and machining, we have evolved into an industrial solutions partner. We combine hands-on experience, engineering and technology to address real production needs.",
+    "stat1": "Since",
+    "stat2": "Tailored solutions",
+    "stat3": "Our focus"
+  },
+  "services": {
+    "eyebrow": "What we do",
+    "title": "Capabilities that move production forward.",
+    "body": "We bring together mechanical, electrical and technological expertise to solve industrial challenges.",
+    "more": "View service",
+    "all": "Explore services",
+    "items": [
+      {
+        "title": "Industrial automation",
+        "body": "Design and integration of control, automation and process optimization solutions.",
+        "image": "/images/services/control-panel-automation.webp"
+      },
+      {
+        "title": "Industrial machinery manufacturing",
+        "body": "Design and manufacture of equipment, structures and components tailored to each need.",
+        "image": "/images/services/conveyor-automation-line.jpg"
+      },
+      {
+        "title": "Industrial maintenance",
+        "body": "Diagnostics, repair, preventive and corrective maintenance for machinery.",
+        "image": "/images/workshop/industrial-oven-maintenance.webp"
+      },
+      {
+        "title": "Turning and machining",
+        "body": "Manufacturing and restoration of special parts based on drawings, samples or specifications.",
+        "image": "/images/workshop/technician-machine-maintenance.webp"
+      },
+      {
+        "title": "Metalworking solutions",
+        "body": "Development of components, adaptations and custom mechanical solutions.",
+        "image": "/images/services/conveyor-curved-line.webp"
+      }
+    ],
+    "detailSets": [
+      [
+        "Automation design and implementation",
+        "Machinery modernization, control-system integration, electromechanical solutions and process optimization."
+      ],
+      [
+        "Custom equipment and structures",
+        "Design, manufacturing, assembly and installation of equipment and components to specific requirements."
+      ],
+      [
+        "Maintenance and diagnostics",
+        "Preventive and corrective maintenance, repairs, component recovery and fault diagnosis."
+      ],
+      [
+        "Special parts and precision machining",
+        "Turning, milling, shafts, bushings and parts made from drawings, samples or specifications."
+      ],
+      [
+        "Mechanical manufacturing and adaptation",
+        "Manufacturing of metal components and development of customized mechanical solutions."
+      ]
+    ]
+  },
+  "products": {
+    "eyebrow": "Automotive line",
+    "title": "Wheel spacers and adapters.",
+    "body": "We manufacture solutions to adapt wheel configurations, with steel and aluminum options based on the required dimensions and bolt pattern.",
+    "cta": "Check my vehicle",
+    "note": "Every application must be verified against the vehicle's measurements and specifications.",
+    "material": "Steel and aluminum manufacturing",
+    "custom": "Custom dimensions and bolt patterns",
+    "shipping": "Shipping throughout Bolivia"
+  },
+  "trust": {
+    "eyebrow": "Experience and trust",
+    "title": "Companies that have trusted our work.",
+    "body": "We have provided services and built business relationships with companies across different productive sectors.",
+    "clients": [
+      "Copelme",
+      "Coronilla",
+      "Protex",
+      "Tortitacos",
+      "Topdrinks"
+    ]
+  },
+  "learning": {
+    "eyebrow": "Social impact",
+    "title": "We develop talent. We build opportunities.",
+    "body": "Our free Technical Co-Learning program introduces young people to tools, machinery and hands-on experiences to develop skills and open new employment and productive opportunities.",
+    "cta": "Discover the program",
+    "join": "I want to participate",
+    "topics": [
+      "Tools and equipment",
+      "SMAW and MIG/MAG welding",
+      "Turning and milling",
+      "Machining",
+      "Electromechanics",
+      "Introduction to industrial automation"
+    ],
+    "note": "A practical learning program. Participation and activities are coordinated directly with STIC.",
+    "paidCourses": "STIC also plans paid intensive technical courses as a complementary option for specialized training."
+  },
+  "award": {
+    "eyebrow": "Recognition",
+    "title": "SuperStar Bolivia 2026 Winner",
+    "body": "Triple Impact category. Recognition for work connecting industrial innovation, productive development and technical learning opportunities."
+  },
+  "process": {
+    "eyebrow": "How we work",
+    "title": "From a need to a solution.",
+    "steps": [
+      "We identify your needs",
+      "We assess and propose",
+      "We design and plan",
+      "We manufacture or implement",
+      "We deliver and follow up"
+    ]
+  },
+  "contact": {
+    "eyebrow": "Let's discuss your project",
+    "title": "Tell us what you need to solve.",
+    "body": "Our team can help assess your requirements and find a technical solution.",
+    "name": "Full name",
+    "company": "Company (optional)",
+    "email": "Email address",
+    "phone": "WhatsApp / Phone",
+    "service": "Type of service",
+    "select": "Choose an option",
+    "message": "Describe your requirement",
+    "send": "Send request",
+    "sending": "Sending…",
+    "success": "Request received! We will contact you.",
+    "error": "Could not send your request. Try again or contact us on WhatsApp.",
+    "required": "This field is required",
+    "services": [
+      "Industrial automation",
+      "Machinery manufacturing",
+      "Industrial maintenance",
+      "Turning and machining",
+      "Wheel spacers and adapters",
+      "Technical co-learning",
+      "Other"
+    ],
+    "attachment": "Attach an image or PDF (optional)"
+  },
+  "footer": {
+    "tagline": "Industrial solutions through engineering, manufacturing and technology.",
+    "location": "Sacaba, Cochabamba, Bolivia",
+    "links": "Explore",
+    "contact": "Contact",
+    "social": "Follow us",
+    "rights": "All rights reserved."
+  },
+  "pages": {
+    "aboutTitle": "A company evolving with industry",
+    "aboutBody": "STIC began in 2010 as a family turning and machining workshop. Today, it applies that experience to integrated industrial solutions, combining mechanical manufacturing, maintenance, automation and technology.",
+    "servicesTitle": "Industrial services",
+    "productsTitle": "Automotive products",
+    "projectsTitle": "Projects and capabilities",
+    "learningTitle": "Technical Co-Learning",
+    "contactTitle": "Contact and quotes",
+    "contactBody": "We are based in Sacaba, Cochabamba, Bolivia. Contact us to discuss your project.",
+    "aboutEyebrow": "Engineering and technology",
+    "aboutHeadline": "From a family workshop to integrated industrial solutions.",
+    "aboutParagraph2": "STIC builds on hands-on experience in turning and machining, while progressively incorporating design, machinery manufacturing, maintenance and automation. Our goal is to understand each need and develop an appropriate technical response.",
+    "aboutParagraph3": "We operate from Sacaba, Cochabamba, with a growth vision connected to Bolivia’s productive development.",
+    "aboutFocus": "Our approach",
+    "aboutFocusTitle": "Engineering applied to real-world needs.",
+    "aboutCards": [
+      {
+        "title": "Technical capability",
+        "body": "Practical experience in manufacturing, maintenance and machining."
+      },
+      {
+        "title": "Tailored solutions",
+        "body": "We adapt design and execution to each customer’s requirements."
+      },
+      {
+        "title": "Productive innovation",
+        "body": "We integrate technology and automation to improve processes."
+      }
+    ],
+    "projectsIntro": "A selection of machinery, manufacturing and technical intervention photos shared by STIC. The images show capabilities and work without attributing unconfirmed client details or technical specifications.",
+    "productsCatalog": "STIC catalogue",
+    "productsPublished": "Published products",
+    "productsPrequote": "The right fit starts with accurate information.",
+    "productsPrequoteBody": "To check an application, share the vehicle make, model, year, bolt pattern, wheel centre and required measurements. STIC will confirm feasibility before manufacturing.",
+    "sendQuery": "Send an inquiry",
+    "learningHeadline": "Technical knowledge that opens opportunities.",
+    "learningParagraph": "The Technical Co-Learning program connects young people with tools, equipment and hands-on experiences in a collaborative environment. It promotes inclusion, women’s participation in technical activities and the development of skills for employment and productive entrepreneurship.",
+    "learningPrinciples": "Principles",
+    "learningPrinciplesTitle": "Hands-on learning, collaboration and inclusion.",
+    "learningCards": [
+      {
+        "title": "Practice",
+        "body": "Learn with tools, machinery and real-world situations."
+      },
+      {
+        "title": "Collaboration",
+        "body": "Share knowledge and develop skills as a team."
+      },
+      {
+        "title": "Opportunities",
+        "body": "Connect young people with technical and productive experiences."
+      }
+    ],
+    "servicesEyebrow": "Capabilities",
+    "serviceLabel": "Service",
+    "automotiveEyebrow": "Automotive",
+    "customManufacturing": "Custom manufacturing",
+    "projectsEyebrow": "Gallery",
+    "socialImpactEyebrow": "Social impact",
+    "handsOnLearning": "Learn by doing",
+    "practicalLearning": "Hands-on learning",
+    "contactEyebrow": "Contact",
+    "letsTalk": "Let’s talk",
+    "projectPhotoLabels": [
+      "Industrial conveyor line",
+      "Curved conveyor system",
+      "Production line",
+      "Industrial equipment maintenance",
+      "Control panel intervention",
+      "Electromechanical maintenance",
+      "Gas system maintenance"
+    ]
+  }
+}
